@@ -1,0 +1,59 @@
+---
+title: "Google Shopping Ads Certification Part 1: Foundations & Requirements"
+author: "Bhamini Raghuram Pillai"
+date: "August 16, 2026"
+format:
+  html:
+    embed-resources: true
+    toc: true
+    number-sections: false
+    theme: cosmo
+---
+
+## Skillshop Completion
+
+As part of this assignment, I completed the three Google Skillshop study modules required for the Google Shopping Ads certification work:
+
+1.  **Grow Your Retail Business with Google**
+2.  **Know How Shopping Ads Work**
+3.  **Identify Key Shopping Ad Requirements**
+
+The screenshot below provides evidence of completion of all three assigned Skillshop modules.
+
+![](skillshop_modules_completed.png)
+
+I also completed the broader **AI-Powered Shopping ads Certification**, which provided additional learning related to Shopping Ads and retail advertising.
+
+![](shopping_ads_certification_completed.png)
+
+## CPP Farm Store Application Reflection
+
+Google Shopping Ads and product listings could help CPP Farm Store improve product discovery by placing relevant products in front of customers who are actively searching for products online. Shopping Ads can display useful information such as product images, titles, and prices before a customer reaches the retailer's website. For CPP Farm Store, this could create an additional path between online search and the ecommerce experience while helping customers discover products they may not have encountered through the physical store alone.
+
+The customer segment that would benefit most from improved online product discovery is convenience-oriented shoppers, including students, faculty, staff, alumni, campus visitors, and customers shopping for gifts or seasonal products. These customers may be interested in CPP Farm Store products but may not know what is currently available. An improved online discovery experience would allow them to browse products before deciding whether to purchase online, visit the physical store, or use an available pickup or fulfillment option.
+
+Before using Shopping Ads, CPP Farm Store would need accurate and consistent product information. Product titles should clearly identify each item, while product images should accurately represent the products being promoted. Prices and availability would need to remain current, and product information should be organized consistently in the product feed. CPP Farm Store would also need relevant ecommerce landing pages where customers can easily understand the product, review important details, and continue toward purchase or another available fulfillment option. Clear information about availability and pickup would also be important when applicable.
+
+One major challenge is maintaining accurate product data. Changes in inventory, pricing, or availability could create inconsistencies between an advertisement and the ecommerce experience. Poor-quality images, unclear product titles, incomplete product information, or weak landing pages could also reduce customer confidence and make advertising less effective. CPP Farm Store would therefore need a process for regularly maintaining its product information before investing heavily in Shopping Ads.
+
+The lessons can be directly applied to our **Shopify Mini-Store, Product Feed, and Retail Media Setup** deliverables. The Shopify Mini-Store can provide organized product and collection pages that support the customer experience after a shopper discovers a product. The Product Feed can standardize important information such as product titles, images, prices, and availability. The Retail Media Setup can then use this product information as the foundation for promoting relevant products through shopping-focused advertising. Together, these deliverables can connect product discovery, ecommerce, and the broader CPP Farm Store omnichannel customer journey.
+
+## Key Takeaways
+
+The main lessons I will apply to the CPP Farm Store project are:
+
+-   Product information must be accurate, complete, and consistent.
+-   Product titles and images are important for online product discovery.
+-   Prices and availability should match between product listings and the ecommerce experience.
+-   Customers should be directed to useful and relevant product landing pages.
+-   The Shopify store, product feed, and retail media strategy should work together as one connected customer experience.
+
+## Appendix
+
+### GitHub Repository
+
+**GitHub Repository:**
+
+### GitHub Pages Website
+
+**GitHub Pages Website:**
